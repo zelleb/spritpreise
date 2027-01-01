@@ -15,3 +15,8 @@
 #-keepclassmembers class fqcn.of.javascript.interface.for.webview {
 #   public *;
 #}
+
+# WorkManager's Room database implementation is instantiated reflectively.
+-keep class androidx.work.impl.WorkDatabase_Impl {
+    <init>();
+}
